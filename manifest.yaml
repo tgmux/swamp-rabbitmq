@@ -1,0 +1,24 @@
+manifestVersion: 1
+name: "@dodgy-cloud/rabbitmq"
+version: "2026.12.13.1"
+license: MIT
+description: >-
+  Manages a RabbitMQ broker through its management HTTP API. Declare virtual
+  hosts, users, permissions, policies, exchanges, queues and bindings in the
+  definition; plan shows the differences without changing anything, and apply
+  makes the broker match, idempotently. Passwords are checked against the
+  stored hash locally, so they are never rewritten needlessly. Also records an
+  overview (versions, listeners, node resources, totals) and runs the broker's
+  health checks (alarms, virtual hosts, TLS certificate expiry, listener ports).
+repository: https://github.com/tgmux/swamp-rabbitmq
+behaviors:
+  - rabbitmq.ts
+additionalFiles:
+  - README.md
+  - LICENSE
+labels:
+  - rabbitmq
+  - amqp
+  - messaging
+  - configuration
+  - health
